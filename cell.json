@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Docs__SGit-Send",
+  "title": "SGit Send docs",
+  "topic": "docs",
+  "name": "sgit-send",
+  "address": "https://sovereignwebsite.github.io/AgileCell__Docs__SGit-Send",
+  "description": "The SG/Send QA and documentation cell: its board, backlog, decisions and pages. Nothing under a disclosure hold is published here.",
+  "lead": "cl-3.send.conductor@dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
